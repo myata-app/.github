@@ -1,0 +1,40 @@
+name: Фича
+description: Новый экран, функция или доработка
+labels: ["feature"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Зачем
+      description: Какую проблему пользователя решаем
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Что делаем
+      description: Коротко, по пунктам
+    validations:
+      required: true
+  - type: input
+    id: figma
+    attributes:
+      label: Макет в Figma
+      description: Ссылка на конкретный фрейм
+      placeholder: https://www.figma.com/design/...?node-id=...
+  - type: textarea
+    id: done
+    attributes:
+      label: Готово, когда
+      description: Критерии приёмки — по ним проверяем PR
+      value: |
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Где
+      multiple: true
+      options: [mobile, landing, pdf, shared, infra]
