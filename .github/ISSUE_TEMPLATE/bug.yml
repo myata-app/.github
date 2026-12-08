@@ -1,0 +1,40 @@
+name: Баг
+description: Что-то работает не так
+labels: ["bug"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидалось / получилось
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Устройство и версия
+      placeholder: iPhone 13, iOS 18.2, Мята 0.3.0 (42)
+  - type: textarea
+    id: media
+    attributes:
+      label: Скриншот или видео
+      description: Без реальных данных пользователей
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Насколько срочно
+      options:
+        - "p0 — ломает запись или теряет данные"
+        - "p1 — мешает, но есть обход"
+        - "p2 — косметика"
+    validations:
+      required: true
